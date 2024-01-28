@@ -6,6 +6,11 @@ The HDR images are only correctly displayed if your device supports it. Check [g
 ![hdr-hampi](https://github.com/albertz/playground/assets/59132/1fc30393-6b6a-46c3-b402-1bbec277bdc5)
 ![hdr-pano](https://github.com/albertz/playground/assets/59132/e0dd28c2-7d14-4c3a-8613-3ecf19dbaf2b)
 
+Here is a photo, where you can maybe see the difference in a browser which supports it (Chrome) vs one which does not (Safari):
+![PXL_20240128_021737928](https://github.com/albertz/playground/assets/59132/a7e584c2-f4b3-4313-876f-58b51efed177)
+(The photo itself also has HDR.)
+The HDR photos are basically much brighter, and the white is more white than the common white.
+
 High-dynamic range (HDR) is to extend the usual color range
 (Standard Dynamic Range (SDR))
 and usually also extends the common 8bit color depth to 10bit or more.
